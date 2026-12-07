@@ -64,7 +64,7 @@ revision:
 
 On December 3, 2026, President Donald Trump signed the Bipartisan American Affordability and Jobs Act of 2026 (BAAJA), a broad federal permitting law that also amends the Federal Power Act to set rules for who pays for the electricity infrastructure that data centers need, including sites used for "artificial intelligence training, deployment, and delivery."
 The law bars utilities from recovering any of the incremental cost of serving a data center that connects after enactment in other customers' rates, confirms that states may charge data centers more and require them to bring their own generation, and directs the Federal Energy Regulatory Commission (FERC) to rewrite its transmission pricing policy for data center customers within 90 days.
-The White House said the law codifies the President's Ratepayer Protection Pledge, a commitment that OpenAI had said it signed before the pledge had any statutory force.
+The White House said the law codifies the President's Ratepayer Protection Pledge, which OpenAI said in November that it had signed.
 
 ## What Happened
 
@@ -96,7 +96,6 @@ Section 2117 directs the Department of Energy to set up a Data Center Community 
 
 In September the House passed the Ratepayer Protection Act 417-3, which only required state regulators to consider data center cost standards.
 BAAJA goes further: it writes a federal floor into the Federal Power Act and leaves rate design above that floor to the states.
-The White House presented the law as codifying the Ratepayer Protection Pledge, which OpenAI said in its national community compact that it had signed.
 The statutory definition lists AI training and deployment by name, alongside cryptocurrency mining and other data center uses, so the rules cover AI compute without being limited to it.
 
 The practical effect depends on rules that do not exist yet.
