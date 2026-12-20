@@ -68,7 +68,7 @@ TechCrunch reported that the previous largest COPPA settlement was TikTok's $400
 
 ## Why It Matters
 
-Six weeks earlier, Google had made its AI products off by default for K-12 student accounts but tied Google Search to the same switch, so a school could keep AI off only by also giving up Search; when the Ledger recorded that change, whether regulators would respond to the bundling was an open question.
+Six weeks earlier, Google had announced that its AI products would be off by default for K-12 student accounts, with Google Search tied to the same switch, so a school could keep AI off only by also giving up Search; when the Ledger recorded that change, whether regulators would respond to the bundling was an open question.
 The FTC's order answers it for children under 13: the remedy separates Search from Gemini-powered chat and forbids Google from penalizing families or schools that choose the version without it.
 It is the first FTC action recorded in the Ledger, and it applies an existing children's privacy rule to a chatbot rollout rather than any AI-specific law.
 

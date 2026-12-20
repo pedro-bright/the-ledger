@@ -69,8 +69,8 @@ The operation targeted economically vulnerable job seekers in countries such as 
 Anthropic wrote that, based on the records it reviewed, the operation never intended to pay the one-time payment in full and that recruits "were meant to be enlisted as frontline soldiers when they arrived in Russia."
 
 According to the report, the operators used Claude as the operation's "back office": to build and maintain a system tracking each recruit from first contact to arrival in Russia, to draft the scripts recruiters used, to plan indirect travel routes that obscured the destination, and to produce payroll sheets and staff performance dashboards.
-They also had Claude build a mobile app, distributed outside the Google Play Store under the OneClickVisa name, that tracked recruits' locations, gave the operators access to call logs and text messages, and had recruits sign over access to a Russian bank account to be opened in their name on arrival.
-Meta's section says the actors ran paid ads on Facebook and Instagram in at least nine countries and used Threads and WhatsApp to pose as recruiters, visa agencies and employers.
+They also had Claude build a mobile app that tracked recruits' locations, gave the operators access to call logs and text messages, and had recruits sign over access to a Russian bank account to be opened in their name on arrival; recruits were told to install the operation's OneClickVisa app from outside the Google Play Store.
+The report says the operation ran paid ads on Facebook and Instagram in at least nine countries, and Meta's section says the actors used Facebook, Instagram, Threads and WhatsApp while posing as job recruiters, visa and relocation agencies, and private employers.
 Of the roughly 190 people who entered the pipeline in September 2026, at least 61 were processed for visas.
 
 The report says the operation was in frequent contact with a Russian military commissariat and the FSB border service, mostly through paperwork for vetting and border entry, but found "no evidence that either government entity directs or finances the company."
@@ -86,7 +86,7 @@ The New York Times and Semafor also reported on the disclosure the same day.
 
 ## Why It Matters
 
-Earlier lab threat reports in the Ledger, such as Anthropic's September attribution of distillation campaigns to Chinese labs, were published by one company about misuse of its own models.
+Anthropic's September attribution of distillation campaigns to Chinese labs and OpenAI's report on a Moonshot extraction campaign were each published by one company about misuse of its own models.
 This disclosure was coordinated across three companies, with Meta writing part of Anthropic's report, because no single service saw the whole operation: Anthropic said that, viewed one prompt at a time, most of the activity on Claude "would have seemed routine for a small software company."
 The case documents AI models used for the administrative work of recruiting foreign nationals for Russia's war, a practice that Amnesty International, as cited in the report, has said amounts to human trafficking.
 
