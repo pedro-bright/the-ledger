@@ -77,4 +77,4 @@ The Verge placed the release alongside the volume of AI-generated mathematics re
 
 What is not known is how many conjectures will survive testing, how many restate findings already in the literature, and how much of the $100 million ceiling will be awarded.
 The four supported conjectures rest on preliminary evidence in a preprint that has not been peer reviewed.
-The grant terms tie eligibility to paid Claude plans and leave publication with the labs, so the record of results, including failures, will depend on grantees reporting them within the six months Anthropic requested.
+The grant terms tie eligibility to Claude Enterprise or Team plan access and leave publication with the labs, so the record of results, including failures, will depend on grantees reporting them within the six months Anthropic requested.
